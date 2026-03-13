@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%237C3AED'/><text x='50' y='72' text-anchor='middle' font-size='60' fill='white' font-family='sans-serif'>A</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#7C3AED" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- PWA / fullscreen support -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-touch-fullscreen" content="yes" />
+    <!-- Orientation: allow both -->
+    <meta name="screen-orientation" content="auto" />
+    <title>EduKids — Aprende Jugando</title>
+    <!-- Fonts: preconnect for speed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- BUG FIX: load Fredoka One + Nunito with proper weights and display=swap fallback -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Ensure fonts load before first paint */
+      :root { font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; }
+      h1, h2, h3, h4, .font-fredoka { font-family: 'Fredoka One', 'Nunito', system-ui, sans-serif; }
+      /* Prevent flash of unstyled content */
+      #root { min-height: 100dvh; background: #4c1d95; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
